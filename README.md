@@ -1,7 +1,7 @@
 # Project Top10 Stocks (WinForms)
 
 ## Setup
-1. Rename `App.config.example` to `App.config`
+1. Copy `App.config.example` to `App.config`
 2. Put your Finnhub token in:
    `<add key="FinnhubToken" value="..."/>`
 
